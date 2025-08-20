@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An Interactive Guide to Making Friends in Hostels</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* A soft, welcoming light blue-gray */
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94), padding 0.5s ease;
+            padding: 0 1.5rem;
+        }
+        .accordion-item.active .accordion-content {
+            padding: 1.5rem 1.5rem;
+        }
+        .accordion-item.active .accordion-icon {
+            transform: rotate(45deg);
+        }
+        .accordion-icon {
+            transition: transform 0.3s ease-in-out;
+        }
+        .gemini-gradient-bg {
+            background: linear-gradient(135deg, #4285F4, #9B72CB, #D96570, #F4B400);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-3xl mx-auto">
+        <!-- Header Section -->
+        <div class="text-center mb-8">
+            <img src="https://i.postimg.cc/F1VhN175/google-gemini-icon.png" alt="Gemini Logo" class="h-10 w-auto mx-auto mb-4">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-gray-800">Your Guide to Building a Network in a New City</h1>
+            <p class="mt-3 text-lg text-gray-600">Making friends in a hostel can be easy and fun. Here are 12 simple tips to help you connect with new people and build lasting friendships.</p>
+        </div>
+
+        <!-- Accordion Container -->
+        <div class="space-y-4">
+            
+            <!-- Tip 1 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-comments w-6 text-center mr-4 text-blue-500"></i>Start With Pleasantries</span>
+                    <i class="accordion-icon fas fa-plus text-blue-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">This is the foundation of every interaction. A simple "hello" or a smile as you pass someone in the hallway breaks down invisible barriers. It signals that you are open and friendly without the pressure of a full conversation. For introverts, this is a low-energy way to build familiarity. Over time, these small greetings can naturally evolve into longer chats as you start recognizing faces. Think of it as planting seeds; not every seed will grow into a tree, but none will grow if you don't plant them first.</p>
+                </div>
+            </div>
+
+            <!-- Tip 2 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-smile-beam w-6 text-center mr-4 text-yellow-500"></i>Greet Roommates With a Smile</span>
+                    <i class="accordion-icon fas fa-plus text-yellow-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Your roommates are your first and most immediate social circle. Creating a positive atmosphere in your shared space is crucial. A smile is a universal sign of goodwill. It makes the room feel like a safe and welcoming space, rather than just a place to sleep. This small, consistent effort builds a foundation of comfort, making it easier to ask for help, share experiences, and potentially form a strong bond. Your room should be your sanctuary, and friendly roommates are a huge part of that.</p>
+                </div>
+            </div>
+
+            <!-- Tip 3 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-book-open w-6 text-center mr-4 text-purple-500"></i>Exchange Stories</span>
+                    <i class="accordion-icon fas fa-plus text-purple-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Stories are what connect us as humans. Everyone in a hostel comes from a different background with a unique story to tell. Sharing a small, personal anecdote—about your hometown, a funny school memory, or your travel experiences—is an act of vulnerability that invites others to do the same. It turns a stranger into a person with a history. Importantly, be an active listener. Ask questions, show genuine curiosity, and remember details. This shows you value their story as much as you want them to value yours.</p>
+                </div>
+            </div>
+            
+            <!-- Tip 4 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-heart w-6 text-center mr-4 text-red-500"></i>Show Interest In Their Hobbies</span>
+                    <i class="accordion-icon fas fa-plus text-red-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">You don't have to love hiking to appreciate someone else's passion for it. When someone talks about their hobby, they're sharing a piece of what makes them happy. Asking questions like, "What do you love most about it?" or "How did you get started?" shows that you respect their interests. This can open doors to new experiences for you, or at the very least, deepen your understanding of them. It's a way of saying, "I'm interested in who you are," which is a powerful message in any new friendship.</p>
+                </div>
+            </div>
+
+            <!-- Tip 5 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-film w-6 text-center mr-4 text-indigo-500"></i>Find People With Similar Interests</span>
+                    <i class="accordion-icon fas fa-plus text-indigo-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Shared interests are a shortcut to connection. Whether it's a love for a specific TV show, a video game, a book series, or a music genre, these commonalities provide an instant topic of conversation. It's a "common language" you both speak. Don't be afraid to mention your interests casually. Wearing a t-shirt of your favorite band or reading a book in a common area can act as a signal to others who share that interest, making it easy for them to approach you.</p>
+                </div>
+            </div>
+
+            <!-- Tip 6 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-users w-6 text-center mr-4 text-green-500"></i>Hang Out In Common Areas</span>
+                    <i class="accordion-icon fas fa-plus text-green-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">You can't meet people if you're always in your room. Common areas are designed for social interaction. By simply being present, you create opportunities for spontaneous conversations. Bring your laptop to the lounge, read a book on the terrace, or watch a match in the TV room. This physical presence makes you a part of the hostel's community fabric and infinitely more approachable than if you're hidden away behind a closed door.</p>
+                </div>
+            </div>
+
+            <!-- Tip 7 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-calendar-check w-6 text-center mr-4 text-pink-500"></i>Participate in Group Events</span>
+                    <i class="accordion-icon fas fa-plus text-pink-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Hostel-organized events are a gift to newcomers. They remove the awkwardness of initiating contact because everyone is there for the same reason: to participate and socialize. A game night, a movie screening, or a local tour provides a shared experience and a natural context for conversation. You're not just strangers; you're teammates, audience members, or fellow explorers. This is often the easiest and most effective way to meet a large number of people quickly.</p>
+                </div>
+            </div>
+
+            <!-- Tip 8 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-handshake-angle w-6 text-center mr-4 text-teal-500"></i>Be Respectful And Accepting</span>
+                    <i class="accordion-icon fas fa-plus text-teal-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">A hostel is a melting pot of cultures, beliefs, and personalities. An open mind is your greatest asset. Listen to different perspectives without judgment, and be curious about backgrounds different from your own. Respecting someone's customs, boundaries, and opinions—even if you don't agree—is fundamental to building trust. People are drawn to those who make them feel seen and accepted for who they are.</p>
+                </div>
+            </div>
+
+            <!-- Tip 9 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-sun w-6 text-center mr-4 text-orange-500"></i>Be Optimistic About People</span>
+                    <i class="accordion-icon fas fa-plus text-orange-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Your mindset shapes your reality. If you enter a social situation assuming people are friendly and want to connect, you will subconsciously act in a more open and welcoming way. This positive energy is contagious and makes others feel more comfortable around you. It's a self-fulfilling prophecy. Instead of worrying about rejection, assume acceptance. This small mental shift can dramatically change the way you approach and are perceived by others.</p>
+                </div>
+            </div>
+
+            <!-- Tip 10 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-language w-6 text-center mr-4 text-cyan-500"></i>Learn Each Other’s Languages</span>
+                    <i class="accordion-icon fas fa-plus text-cyan-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Making an effort to learn a few simple phrases in someone's native language is a profound sign of respect and genuine interest. It says, "I care enough to step into your world." It's a fantastic ice-breaker that often leads to laughter and a fun exchange. It doesn't matter if your pronunciation is perfect; the effort is what counts and can create an instant, memorable connection.</p>
+                </div>
+            </div>
+
+            <!-- Tip 11 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-question-circle w-6 text-center mr-4 text-lime-500"></i>Ask For Help When Needed</span>
+                    <i class="accordion-icon fas fa-plus text-lime-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Asking for a small favor—like directions, a restaurant recommendation, or help with a tricky lock—is a surprisingly effective social tool. It makes you appear humble and approachable, and it allows the other person to feel knowledgeable and helpful. This phenomenon, known as the Ben Franklin effect, suggests that people like you more after they've done you a favor. It creates a small, positive interaction that can easily lead to a longer conversation.</p>
+                </div>
+            </div>
+
+            <!-- Tip 12 -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-utensils w-6 text-center mr-4 text-rose-500"></i>Share Food</span>
+                    <i class="accordion-icon fas fa-plus text-rose-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">Across all cultures, sharing a meal is a fundamental act of community and friendship. Offering a snack from your hometown or inviting someone to join you for dinner is a simple, powerful gesture of goodwill. It's a universal language that says, "I welcome you." It creates a relaxed, informal setting where conversation can flow easily, turning a simple meal into a shared experience and a potential friendship.</p>
+                </div>
+            </div>
+
+            <!-- Source Section -->
+            <div class="accordion-item bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                    <span class="text-lg font-bold text-gray-800 flex items-center"><i class="fas fa-link w-6 text-center mr-4 text-gray-500"></i>Source</span>
+                    <i class="accordion-icon fas fa-plus text-gray-500"></i>
+                </button>
+                <div class="accordion-content">
+                    <p class="text-gray-700 leading-relaxed">The foundational tips in this guide were adapted from content originally created for student housing blogs. You can find similar helpful articles about student life online. <a href="#" class="text-blue-600 hover:underline">Click here for an example source.</a></p>
+                </div>
+            </div>
+
+        </div>
+        
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-gray-500">
+            <p class="font-semibold">Built by a Google Student Ambassador for hostellers.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Get all the accordion headers
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+        // Add a click event listener to each header
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const accordionItem = header.parentElement;
+                const accordionContent = header.nextElementSibling;
+
+                // Toggle the active class on the accordion item
+                accordionItem.classList.toggle('active');
+
+                // If the item is active, set its max-height to its scrollHeight, otherwise set it to 0
+                if (accordionItem.classList.contains('active')) {
+                    accordionContent.style.maxHeight = accordionContent.scrollHeight + 'px';
+                } else {
+                    accordionContent.style.maxHeight = '0px';
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
